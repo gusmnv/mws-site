@@ -63,8 +63,8 @@ p{margin:0}
 
 /* ticker */
 .ticker{display:block;background:#fff;color:var(--blue);overflow:hidden;white-space:nowrap;text-decoration:none;padding-top:env(safe-area-inset-top,0px)}
-.ticker .tk{display:inline-flex;animation:tk 50s linear infinite;padding:8px 0}
-.ticker span{font:500 10.5px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;padding-right:48px}
+.ticker .tk{display:inline-flex;animation:tk 64s linear infinite;padding:8px 0}
+.ticker span{font:500 10.5px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;padding-right:72px}
 @keyframes tk{to{transform:translateX(-50%)}}
 
 /* header */
@@ -86,10 +86,9 @@ nav.main{max-width:var(--max);margin:0 auto;display:flex;justify-content:center;
 nav.main a,nav.main button{font:500 11.5px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;opacity:.88;background:none;border:0;color:inherit;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:8px}
 nav.main a:hover,nav.main button:hover{opacity:1}
 header.top.slim nav.main{display:none}
-.drawer{position:fixed;inset:0;z-index:60;background:var(--blue);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 22px) var(--padr) 40px var(--pad);display:flex;flex-direction:column;gap:4px;overflow:auto}
-.drawer .x{align-self:flex-end;background:none;border:1px solid rgba(255,255,255,.4);color:inherit;width:48px;height:48px;font-size:22px;cursor:pointer}
-.drawer .big{font:800 clamp(26px,7vw,40px)/1.2 var(--head);text-transform:uppercase;letter-spacing:-.03em;text-decoration:none;padding:12px 0;border:0;border-bottom:1px solid rgba(255,255,255,.14);background:none;color:inherit;text-align:left;cursor:pointer;display:flex;align-items:center;gap:12px}
-.drawer .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+.mm{position:fixed;left:0;right:0;bottom:0;top:var(--mmt,0px);z-index:39;display:flex;flex-direction:column}.mm-panel{background:#F2F3F6;color:#0D132D;max-height:100%;overflow:auto;outline:0;display:flex;flex-direction:column;animation:mmdown .28s cubic-bezier(.2,.7,.2,1)}.mm-scrim{flex:1;background:rgba(13,19,45,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);animation:mmfade .25s ease}@keyframes mmdown{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}@keyframes mmfade{from{opacity:0}to{opacity:1}}.mm-in{width:100%;box-sizing:border-box;max-width:calc(var(--max,1380px) + var(--pad) + var(--padr));margin:0 auto;padding-left:var(--pad);padding-right:var(--padr);padding-top:40px;padding-bottom:48px;display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr) auto;min-height:min(470px,calc(100vh - var(--mmt,0px) - 60px))}.mm-cats{display:grid;align-content:start;justify-items:start;gap:2px;padding-right:32px}.mm-cat{display:inline-flex;align-items:center;gap:9px;background:none;border:0;padding:8px 0;color:inherit;cursor:pointer;text-align:left;font:700 12.5px/1.2 var(--head);font-stretch:125%;letter-spacing:.16em;text-transform:uppercase;transition:color .15s,transform .15s}.mm-cat::after{content:"";flex:none;border-left:5px solid currentColor;border-top:3.5px solid transparent;border-bottom:3.5px solid transparent;opacity:.9}.mm-cat:hover,.mm-cat[aria-expanded="true"]{color:#7A8197;transform:translateX(4px)}.mm-subs{border-left:1px solid #D7DAE3;padding-left:32px;min-width:0}.mm-sub{display:grid;align-content:start;justify-items:start;gap:2px;animation:mmfade .2s ease}.mm-sub a,.mm-sub button{display:block;background:none;border:0;padding:8px 0;text-align:left;color:#0D132D;cursor:pointer;text-decoration:none;font:500 12px/1.2 var(--head);font-stretch:125%;letter-spacing:.14em;text-transform:uppercase;transition:color .15s}.mm-sub a:hover,.mm-sub button:hover{color:#7A8197}.mm-sub .mm-back,.mm-st{display:none}.mm-cards{padding-left:32px}.mm-set{display:grid;grid-template-columns:repeat(2,220px);gap:16px;animation:mmfade .2s ease}.mm-card{display:grid;align-content:start;gap:10px;text-decoration:none;color:#0D132D;background:none;border:0;padding:0;cursor:pointer;text-align:left;font:inherit}.mm-media{display:block;position:relative;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:#0D132D;color:#fff}.mm-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.mm-card:hover .mm-media img{transform:scale(1.04)}.mm-t{position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:space-between}.mm-t small{font:500 10px/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}.mm-t b{display:block;font:800 40px/1 var(--head);font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase}.mm-t em{display:block;font-style:normal;font-size:13px;line-height:1.35;color:rgba(255,255,255,.8);margin-top:8px}.mm-cap{font:600 10.5px/1.3 var(--head);font-stretch:125%;letter-spacing:.14em;text-transform:uppercase}.mm-card:hover .mm-cap{color:#7A8197}.mm-foot{display:none}@media (max-width:860px){.mm-scrim{display:none}.mm-panel{flex:1}.mm-in{display:block;min-height:0;flex:1;padding-top:6px;padding-bottom:20px}.mm-cards{display:none}.mm-cats{display:block;padding:0}.mm-cat{display:flex;width:100%;justify-content:space-between;padding:21px 0;border-bottom:1px solid #D7DAE3;font-size:14px}.mm-cat:hover,.mm-cat[aria-expanded="true"]{transform:none;color:inherit}.mm-subs{border:0;padding:0}.mm.drill .mm-cats{display:none}.mm-sub .mm-back{display:inline-flex;align-items:center;gap:10px;padding:16px 0 6px;color:#7A8197;font:500 11px/1 var(--mono);letter-spacing:.16em}.mm-sub .mm-back::before{content:"";border-right:5px solid currentColor;border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}.mm-st{display:block;margin:10px 0 6px;font:800 26px/1.05 var(--head);font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase}.mm-sub{display:block}.mm-sub a,.mm-sub button{width:100%;padding:18px 0;border-bottom:1px solid #D7DAE3;font-size:13px}.mm-foot{display:grid;gap:12px;padding:16px max(4vw,16px) calc(18px + env(safe-area-inset-bottom,0px));border-top:1px solid #D7DAE3;background:#F2F3F6}.mm-join{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:8px;background:#0D132D;color:#fff;text-decoration:none;font:700 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase}.mm-x{text-align:center;padding:6px 0;color:#7A8197;text-decoration:none;font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}}@media (prefers-reduced-motion:reduce){.mm-panel,.mm-scrim,.mm-sub,.mm-set{animation:none}}.menu-btn i::before,.menu-btn i::after{transition:transform .2s}.menu-btn[aria-expanded="true"] i{gap:0}.menu-btn[aria-expanded="true"] i::before{transform:translateY(.75px) rotate(45deg)}.menu-btn[aria-expanded="true"] i::after{transform:translateY(-.75px) rotate(-45deg)}
+header.top{transition:background-color .2s,color .2s}body.mm-on header.top{background:#fff;color:#0D132D}body.mm-on .hbar{border-bottom-color:rgba(13,19,45,.18)}body.mm-on .brand img{filter:brightness(0) saturate(100%) invert(7%) sepia(36%) saturate(2716%) hue-rotate(209deg) brightness(93%) contrast(99%)}body.mm-on .hlink{opacity:1}body.mm-on .hright .btn.w{background:#0D132D;color:#fff;border-color:#0D132D}
 
 /* hero */
 .hero{background:var(--blue);color:#fff;padding:clamp(64px,8vw,120px) var(--padr) 0 var(--pad)}
@@ -116,7 +115,7 @@ header.top.slim nav.main{display:none}
 /* plans */
 .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1040px;margin:0 auto}
 .plan{border:1px solid rgba(255,255,255,.28);padding:36px 32px;display:flex;flex-direction:column;gap:16px}
-.plan .k{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.plan .k{display:flex;justify-content:space-between;align-items:center;gap:10px 12px;flex-wrap:wrap}
 .plan .k h3{font-size:20px;font-weight:700}
 .plan .tag{font:700 10px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;border:1px solid currentColor;padding:6px 9px;white-space:nowrap}
 .plan .price{font:800 clamp(52px,5vw,72px)/1 var(--head);letter-spacing:-.05em;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-top:6px}
@@ -233,9 +232,9 @@ footer{background:var(--blue);color:#fff;padding:72px var(--padr) calc(40px + en
 .fgrid a:hover{opacity:1}
 .legal{max-width:var(--max);margin:56px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);display:grid;gap:12px;font-size:13.5px;color:rgba(255,255,255,.55)}
 
-h1,h2,h3,.brand b,.stat b,.plan .price,.calls b,.score b,.pick b,.drawer .big,.yrs b{font-stretch:125%}
+h1,h2,h3,.brand b,.stat b,.plan .price,.calls b,.score b,.pick b,.yrs b{font-stretch:125%}
 /* rounded corners, same as the Whop checkout default */
-.btn,.tabs button,.drawer .x,.box .x,.pair img,.menu-btn{border-radius:8px}
+.btn,.tabs button,.box .x,.pair img,.menu-btn{border-radius:8px}
 .plan,.inc,.trade,.card,.box,.pick a{border-radius:12px}
 .trade{overflow:hidden}
 .plan .tag{border-radius:6px}
@@ -326,22 +325,18 @@ h1,h2,h3,.brand b,.stat b,.plan .price,.calls b,.score b,.pick b,.drawer .big,.y
 </head>
 <body>
 <!--BODY-START-->
-<a class="ticker" href="#pricing" aria-label="Pricing: from $99 a month or $660 a year">
- <div class="tk" aria-hidden="true"><span>Private trading &amp; investment group · Members only · Every call in real time · Bitcoin, stocks, macro · From $99 a month or $660 a year →</span><span>Private trading &amp; investment group · Members only · Every call in real time · Bitcoin, stocks, macro · From $99 a month or $660 a year →</span><span>Private trading &amp; investment group · Members only · Every call in real time · Bitcoin, stocks, macro · From $99 a month or $660 a year →</span><span>Private trading &amp; investment group · Members only · Every call in real time · Bitcoin, stocks, macro · From $99 a month or $660 a year →</span></div>
+<a class="ticker" href="#pricing" aria-label="33% promotion on the Yearly Membership: $660 instead of $990">
+ <div class="tk" aria-hidden="true"><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span><span>33% PROMOTION YEARLY MEMBERSHIP JUST TODAY</span></div>
 </a>
 <header class="top" id="top">
  <div class="hbar">
-  <div class="hleft"><button class="menu-btn" id="menu-open" type="button" aria-expanded="false" aria-controls="drawer"><i></i><span>Menu</span></button></div>
+  <div class="hleft"><button class="menu-btn" id="menu-open" type="button" data-menu aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><i></i><span>Menu</span></button></div>
   <a class="brand" href="/" aria-label="Mr. Wall Street, home"><img src="/lion.svg" alt="" width="34" height="34"><b>MR. WALL STREET</b></a>
   <div class="hright"><a class="hlink" href="/login">Log in</a><a class="btn w" href="/join"><span class="jf">Join now</span><span class="js">Join</span></a></div>
  </div>
  <nav class="main" aria-label="Sections"><a href="#features">Features</a><a href="#pricing">Pricing</a><button type="button" data-ap>Active Positions</button><a href="#record">Track record</a><a href="#about">About us</a></nav>
 </header>
-<div class="drawer" id="drawer" hidden>
- <button class="x" id="menu-close" type="button" aria-label="Close menu">×</button>
- <a class="big" href="#features">Features</a><a class="big" href="#pricing">Pricing</a><button class="big" type="button" data-ap>Active Positions</button><a class="big" href="#record">Track record</a><a class="big" href="#about">About us</a>
- <div class="row"><a class="btn w" href="/join">Join now</a><a class="btn o" href="/login">Log in</a></div>
-</div>
+<div class="mm" id="drawer" hidden><div class="mm-panel" role="dialog" aria-modal="true" aria-label="Menu" tabindex="-1"><div class="mm-in"><nav class="mm-cats" aria-label="Menu"><button class="mm-cat" type="button" data-k="m1" aria-expanded="false" aria-controls="m1">Membership</button><button class="mm-cat" type="button" data-k="m2" aria-expanded="false" aria-controls="m2">Inside</button><button class="mm-cat" type="button" data-k="m3" aria-expanded="false" aria-controls="m3">Results</button><button class="mm-cat" type="button" data-k="m4" aria-expanded="false" aria-controls="m4">About</button><button class="mm-cat" type="button" data-k="m5" aria-expanded="false" aria-controls="m5">Account</button></nav><div class="mm-subs"><div class="mm-sub" id="m1" hidden><button class="mm-back" type="button">Back</button><p class="mm-st">Membership</p><a href="/join?plan=yearly">Yearly Membership</a><a href="/join?plan=monthly">Monthly Membership</a><a href="#pricing">Pricing</a><a href="#how">How it works</a><a href="#faq">Questions</a></div><div class="mm-sub" id="m2" hidden><button class="mm-back" type="button">Back</button><p class="mm-st">Inside</p><a href="#features">Features</a><button type="button" data-ap>Active Positions</button><a href="#reviews">Reviews</a></div><div class="mm-sub" id="m3" hidden><button class="mm-back" type="button">Back</button><p class="mm-st">Results</p><a href="#record">Track record</a><a href="https://x.com/mrofwallstreet" target="_blank" rel="noopener">Calls on X</a></div><div class="mm-sub" id="m4" hidden><button class="mm-back" type="button">Back</button><p class="mm-st">About</p><a href="#about">About us</a><a href="mailto:contact@mrofwallstreet.com">Contact</a><a href="/terms">Terms of service</a><a href="/privacy">Privacy policy</a></div><div class="mm-sub" id="m5" hidden><button class="mm-back" type="button">Back</button><p class="mm-st">Account</p><a href="/login">Log in</a><a href="/signup">Create account</a><a href="/app">Member area</a></div></div><div class="mm-cards"><div class="mm-set" data-set="m0"><a class="mm-card" href="/join?plan=yearly"><span class="mm-media"><span class="mm-t"><small>Yearly Membership</small><span><b>33% off</b><em>$660 a year instead of $990</em></span></span></span><span class="mm-cap">Yearly Membership</span></a><a class="mm-card" href="#record"><span class="mm-media"><img src="/record/btc-top-after.jpg" alt="" loading="lazy" decoding="async"></span><span class="mm-cap">Called the 126k cycle top</span></a></div><div class="mm-set" data-set="m1" hidden><a class="mm-card" href="/join?plan=yearly"><span class="mm-media"><span class="mm-t"><small>Yearly Membership</small><span><b>33% off</b><em>$660 a year instead of $990</em></span></span></span><span class="mm-cap">Yearly Membership</span></a><a class="mm-card" href="/join?plan=monthly"><span class="mm-media"><span class="mm-t"><small>Monthly Membership</small><span><b>$99</b><em>per month, cancel anytime</em></span></span></span><span class="mm-cap">Monthly Membership</span></a></div><div class="mm-set" data-set="m2" hidden><button class="mm-card" type="button" data-ap><span class="mm-media"><span class="mm-t"><small>Members only</small><span><b>Live</b><em>every open position</em></span></span></span><span class="mm-cap">Active Positions</span></button><a class="mm-card" href="#features"><span class="mm-media"><img src="/record/btc-short-jun-after.jpg" alt="" loading="lazy" decoding="async"></span><span class="mm-cap">Real-time trading</span></a></div><div class="mm-set" data-set="m3" hidden><a class="mm-card" href="#record"><span class="mm-media"><img src="/record/btc-top-after.jpg" alt="" loading="lazy" decoding="async"></span><span class="mm-cap">Called the 126k cycle top</span></a><a class="mm-card" href="#record"><span class="mm-media"><img src="/record/btc-ema-after.jpg" alt="" loading="lazy" decoding="async"></span><span class="mm-cap">Called the break below 87k</span></a></div><div class="mm-set" data-set="m4" hidden><a class="mm-card" href="#about"><span class="mm-media"><span class="mm-t"><small>About us</small><span><b>10+</b><em>years in the markets</em></span></span></span><span class="mm-cap">About us</span></a><a class="mm-card" href="https://x.com/mrofwallstreet" target="_blank" rel="noopener"><span class="mm-media"><span class="mm-t"><small>Follow</small><span><b>X</b><em>@mrofwallstreet</em></span></span></span><span class="mm-cap">Calls on X</span></a></div><div class="mm-set" data-set="m5" hidden><a class="mm-card" href="/app"><span class="mm-media"><span class="mm-t"><small>Members</small><span><b>App</b><em>Telegram links and Active Positions</em></span></span></span><span class="mm-cap">Member area</span></a><a class="mm-card" href="/join"><span class="mm-media"><span class="mm-t"><small>New here</small><span><b>Join</b><em>pick your membership</em></span></span></span><span class="mm-cap">Become a member</span></a></div></div></div><div class="mm-foot"><a class="mm-join" href="/join">Join now</a><a class="mm-x" href="https://x.com/mrofwallstreet" target="_blank" rel="noopener">@mrofwallstreet on X</a></div></div><div class="mm-scrim" data-close></div></div>
 
 <main>
 <section class="hero" id="hero">
@@ -368,10 +363,10 @@ h1,h2,h3,.brand b,.stat b,.plan .price,.calls b,.score b,.pick b,.drawer .big,.y
 
 <section class="band blue" id="pricing">
  <div class="wrap">
-  <div class="head center"><h2>Choose your plan</h2><p class="lead">Both plans unlock everything. The only difference is how you pay.</p></div>
+  <div class="head center"><h2>Choose your plan</h2><p class="lead">Both plans unlock everything. Choose your commitment.</p></div>
   <div class="plans">
-   <div class="plan"><div class="k"><h3>Monthly</h3><span class="tag">Most popular</span></div><div class="price">$99<small>/ month</small></div><p>Cancel anytime. The easiest way in.</p><a class="btn w" href="/join?plan=monthly">Join monthly</a></div>
-   <div class="plan best"><div class="k"><h3>Yearly</h3><span class="tag">Best value</span></div><div class="price"><s>$990</s>$660<small>/ year</small></div><p>$55 a month, billed yearly. Save $528 a year.</p><a class="btn b" href="/join?plan=yearly">Join yearly</a></div>
+   <div class="plan"><div class="k"><h3>Monthly Membership</h3><span class="tag">Most popular</span></div><div class="price">$99<small>/ month</small></div><p>Cancel anytime. The easiest way in.</p><a class="btn w" href="/join?plan=monthly">Join monthly</a></div>
+   <div class="plan best"><div class="k"><h3>Yearly Membership</h3><span class="tag">Best value</span></div><div class="price"><s>$990</s>$660<small>/ year</small></div><p>$55 a month, billed yearly. Save $528 a year.</p><a class="btn b" href="/join?plan=yearly">Join yearly</a></div>
   </div>
   <div class="inc"><p class="mono">Every plan includes</p><ul id="inc"></ul></div>
   <div class="assure mono"><span>Secure checkout by Whop</span><span>Telegram access in seconds</span><span>Rated 4.9 of 5</span></div>
@@ -405,7 +400,7 @@ h1,h2,h3,.brand b,.stat b,.plan .price,.calls b,.score b,.pick b,.drawer .big,.y
  <div class="wrap">
   <div class="head"><h2>How it works</h2></div>
   <div class="steps">
-   <div><span class="mono">Step 1</span><h3>Choose your plan</h3><p>Monthly at $99 or yearly at $660. Secure checkout by Whop.</p></div>
+   <div><span class="mono">Step 1</span><h3>Choose your plan</h3><p>Monthly Membership at $99 or Yearly Membership at $660. Secure checkout by Whop.</p></div>
    <div><span class="mono">Step 2</span><h3>Your account unlocks</h3><p>In seconds. Your personal Telegram links and the Active Positions are waiting in the member area.</p></div>
    <div><span class="mono">Step 3</span><h3>Follow every call</h3><p>Entry, target, stop and the reasoning, the moment I take the trade. Ask me anything in the Chat.</p></div>
   </div>
@@ -452,8 +447,8 @@ h1,h2,h3,.brand b,.stat b,.plan .price,.calls b,.score b,.pick b,.drawer .big,.y
   <h3 id="ap-t">Active Positions</h3>
   <p>Every open position, with the entry, the target and the stop, is inside the member area. Become a member to see them. Choose your package:</p>
   <div class="pick">
-   <a href="/join?plan=monthly"><span class="mono">Monthly</span><b>$99</b><span>per month. Cancel anytime.</span></a>
-   <a class="best" href="/join?plan=yearly"><span class="mono">Yearly · Best value</span><b><s>$990</s>$660</b><span>per year. $55 a month.</span></a>
+   <a href="/join?plan=monthly"><span class="mono">Monthly Membership</span><b>$99</b><span>per month. Cancel anytime.</span></a>
+   <a class="best" href="/join?plan=yearly"><span class="mono">Yearly Membership · Best value</span><b><s>$990</s>$660</b><span>per year. $55 a month.</span></a>
   </div>
   <p class="small">Already a member? <a href="/app#portfolio">Open your Active Positions</a>.</p>
  </div>
@@ -470,7 +465,7 @@ const FEAT=[
  ["Community","Private community","A private room of serious traders and investors, with me in it every day. Ask your questions, share your trades, compare positioning.",["Direct access to me in the chat","Members who trade, not spectators","Answers from me, not from a support team"]],
  ["Exchanges","Exchange benefits","Members get better terms at the exchanges I use: higher VIP tiers, lower fees and promotions negotiated for the group, not for the public.",["Higher VIP tiers on partner exchanges","Fee discounts and exclusive promotions","Negotiated for members only"]]
 ];
-document.getElementById("feat").innerHTML=FEAT.map(f=>`<article><span class="mono">${esc(f[0])}</span><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p><ul>${f[3].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`).join("");
+document.getElementById("feat").innerHTML=FEAT.map(f=>`<article><span class="mono">${esc(f[0])}</span><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></article>`).join("");
 
 const INC=["Exclusive channel: every position, with entry, target and stop","My long-term portfolio, with the levels and the reasoning","Real-time macro and geopolitical updates","The Chat: direct access to me and to serious traders","Member area: your Telegram links and the Active Positions","Exchange benefits negotiated for members"];
 document.getElementById("inc").innerHTML=INC.map(x=>`<li>${esc(x)}</li>`).join("");
@@ -507,7 +502,7 @@ const QA=[
  ["Is there a minimum capital?","No. The calls are the same for a $1,000 account and a $1,000,000 account. What matters is discipline, not size. Many members started small and scaled as the results came in."],
  ["How many trades per week?","As many as the market gives, not one more. Some weeks are quiet, some are busy. I do not trade to fill a schedule, and that is exactly why the results hold. Long-term positions are updated as markets move."],
  ["Is Mr. Wall Street active in the channels?","Every single day since April 2024, without one day missed. I post, I answer members in the Chat and in Feedback, and I run the room myself. No team, no ghostwriters."],
- ["What is the difference between the plans?","Nothing inside. Both unlock everything. The only difference is how you pay: Monthly is the easiest way in, and Yearly works out at $55 a month, saving you $528 a year."],
+ ["What is the difference between the plans?","Nothing inside. Both unlock everything. The only difference is how you pay: Monthly Membership is the easiest way in, and Yearly Membership works out at $55 a month, saving you $528 a year."],
  ["Can I cancel?","Yes, at any time, from your member area: Membership, then Cancel at period end (and confirm). Access stays until the end of the paid period. Because access is digital and instant, payments are final."],
  ["How do I reach support?","From your member area: open Feedback, write, and the answer comes back on the same page, with a Telegram note the moment it lands. Or ask in the Chat. Our only channels are the member area, contact@mrofwallstreet.com, @mrofwallstreet on Telegram (with our bot, @MrWallStreetBot) and @mrofwallstreet on X. Anything else claiming to be Mr. Wall Street is a scam: block and report."]
 ];
@@ -534,20 +529,19 @@ recT.querySelectorAll("button").forEach((b,i)=>{b.addEventListener("click",()=>s
 showRec(0);
 
 /* header, menu and members-only dialog */
-const top=document.getElementById("top"),dr=document.getElementById("drawer"),mo=document.getElementById("menu-open"),mc=document.getElementById("menu-close");
+const top=document.getElementById("top"),dr=document.getElementById("drawer"),mo=document.getElementById("menu-open");
 const ap=document.getElementById("ap"),apx=document.getElementById("ap-x");
 let back=null;
 const onScroll=()=>top.classList.toggle("slim",window.scrollY>320);
 window.addEventListener("scroll",onScroll,{passive:true});onScroll();
 const lockScroll=on=>{document.body.style.overflow=on?"hidden":""};
-const openM=o=>{dr.hidden=!o;mo.setAttribute("aria-expanded",String(o));lockScroll(o);(o?mc:mo).focus()};
-const openAP=o=>{if(o){back=document.activeElement;dr.hidden=true;mo.setAttribute("aria-expanded","false")}ap.hidden=!o;lockScroll(o);if(o)apx.focus();else if(back)back.focus()};
-mo.addEventListener("click",()=>openM(true));mc.addEventListener("click",()=>openM(false));
-dr.addEventListener("click",e=>{if(e.target.closest("a"))openM(false)});
+function mwsMenu(){var b=document.querySelector("[data-menu]"),w=document.getElementById("drawer");if(!b||!w)return null;var h=document.querySelector("header.top"),lab=b.querySelector("span"),pn=w.querySelector(".mm-panel"),cs=[].slice.call(w.querySelectorAll(".mm-cat")),ss=[].slice.call(w.querySelectorAll(".mm-set")),mq=window.matchMedia("(max-width:860px)");function act(k){cs.forEach(function(c){var on=c.getAttribute("data-k")===k;c.setAttribute("aria-expanded",String(on));document.getElementById(c.getAttribute("data-k")).hidden=!on});w.classList.toggle("drill",!!k&&mq.matches);var t=k||"m0";ss.forEach(function(s){s.hidden=s.getAttribute("data-set")!==t});}function place(){var r=h?h.getBoundingClientRect().bottom:0;w.style.setProperty("--mmt",Math.max(0,Math.round(r))+"px")}function o(v){if(v){act(null);place()}w.hidden=!v;document.body.classList.toggle("mm-on",v);b.setAttribute("aria-expanded",String(v));b.setAttribute("aria-label",v?"Close menu":"Open menu");lab&&(lab.textContent=v?"Close":"Menu");document.body.style.overflow=v?"hidden":"";(v?pn:b).focus()}b.addEventListener("click",function(){o(w.hidden)});cs.forEach(function(c){var k=c.getAttribute("data-k");c.addEventListener("click",function(){act(k);if(mq.matches){var s=document.getElementById(k),x=s&&s.querySelector(".mm-back");x&&x.focus()}});c.addEventListener("mouseenter",function(){mq.matches||act(k)});c.addEventListener("focus",function(){mq.matches||act(k)})});[].slice.call(w.querySelectorAll(".mm-back")).forEach(function(x){x.addEventListener("click",function(){var c=w.querySelector(".mm-cat[aria-expanded=\"true\"]");act(null);c&&c.focus()})});w.addEventListener("click",function(e){(e.target.closest("a")||e.target.closest("[data-close]"))&&o(!1)});document.addEventListener("keydown",function(e){"Escape"!==e.key||w.hidden||o(!1)});window.addEventListener("resize",function(){w.hidden||(place(),act(null))});return{close:function(){w.hidden||o(!1)}}}
+const M=mwsMenu();
+const openAP=o=>{if(o){back=dr.contains(document.activeElement)?mo:document.activeElement;M&&M.close()}ap.hidden=!o;lockScroll(o);if(o)apx.focus();else if(back)back.focus()};
 document.querySelectorAll("[data-ap]").forEach(b=>b.addEventListener("click",()=>openAP(true)));
 apx.addEventListener("click",()=>openAP(false));
 ap.addEventListener("click",e=>{if(e.target===ap)openAP(false)});
-document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(!ap.hidden)openAP(false);else if(!dr.hidden)openM(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!ap.hidden)openAP(false)});
 const hashAP=()=>{if(location.hash==="#positions"){openAP(true);history.replaceState(null,"",location.pathname+location.search)}};window.addEventListener("hashchange",hashAP);hashAP();
 }
 </script>
